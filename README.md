@@ -1,3 +1,5 @@
+<img src="icon.png" width="96" alt="IDK Web App icon">
+
 # IDK-Web-App
 A helpful web app for Apple Retail (Apple, Inc.)
 
